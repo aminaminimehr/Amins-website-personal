@@ -297,18 +297,19 @@ header .navbar .nav-link::after {
 
 .section-heading {
     display: grid;
-    grid-template-columns: minmax(180px, 260px) minmax(0, 1fr);
-    gap: 2rem;
-    align-items: baseline;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.55rem;
+    align-items: start;
     margin-bottom: 2rem;
 }
 
-.section-heading h3 {
+#content .academic-section .section-heading h3 {
     margin: 0;
     color: var(--academic-text) !important;
     font-family: var(--academic-serif) !important;
     font-size: clamp(1.65rem, 3vw, 2.2rem);
     font-weight: 700;
+    line-height: 1.15;
 }
 
 .section-heading h3::before {
@@ -765,7 +766,7 @@ footer .card,
         margin-bottom: 1.25rem;
     }
 
-    .section-heading h3 {
+    #content .academic-section .section-heading h3 {
         font-size: 1.55rem;
     }
 
