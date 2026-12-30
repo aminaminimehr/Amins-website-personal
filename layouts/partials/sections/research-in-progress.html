@@ -1,0 +1,19 @@
+{{ if .Site.Params.researchInProgress.enable | default false }}
+{{- $research := .Site.Language.Params.researchInProgress | default .Site.Params.researchInProgress -}}
+<section id="research-in-progress" class="academic-section">
+    <div class="container">
+        <div class="section-heading">
+            <h3>{{ $research.title | default "Research in Progress" }}</h3>
+            <p>{{ $research.description }}</p>
+        </div>
+        <ul class="research-project-list">
+            {{ range $research.items }}
+            <li class="research-project-item">
+                <h4>{{ .title }}</h4>
+                <p class="publication-authors">{{ .authors }}</p>
+            </li>
+            {{ end }}
+        </ul>
+    </div>
+</section>
+{{ end }}

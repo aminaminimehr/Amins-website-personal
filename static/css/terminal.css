@@ -377,6 +377,28 @@ header .navbar .nav-link::after {
     border-top: 1px solid var(--academic-line);
 }
 
+.research-project-list {
+    display: grid;
+    gap: 0;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border-top: 1px solid var(--academic-line);
+}
+
+.research-project-item {
+    padding: 1.3rem 0;
+    border-bottom: 1px solid var(--academic-line);
+}
+
+.research-project-item h4 {
+    margin: 0 0 0.45rem;
+    color: var(--academic-text);
+    font-size: 1.05rem;
+    font-weight: 650;
+    line-height: 1.45;
+}
+
 .publication-item {
     display: grid;
     grid-template-columns: 96px minmax(0, 1fr);
@@ -780,6 +802,7 @@ footer .card,
     }
 
     .publication-list,
+    .research-project-list,
     .academic-timeline,
     .education-list,
     .project-list {
@@ -787,6 +810,7 @@ footer .card,
     }
 
     .publication-item,
+    .research-project-item,
     .timeline-item,
     .education-item,
     .project-item {

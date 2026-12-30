@@ -4,7 +4,7 @@
     <div class="container">
         <div class="section-heading">
             <h3>{{ $publications.title | default "Publications" }}</h3>
-            <p>Selected peer-reviewed and working research in finance, economics, and machine learning.</p>
+            <p>Selected peer-reviewed publications in finance, economics, and machine learning.</p>
         </div>
         <ol class="publication-list">
             {{ range $index, $publication := $publications.items }}

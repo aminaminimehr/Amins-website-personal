@@ -893,6 +893,15 @@ params:
       #     - icon: fab fa-github
       #       url: https://github.com/gurusabarish/HugoProfileV2
 
+  # Research in Progress
+  researchInProgress:
+    enable: true
+    title: "Research in Progress"
+    description: "Ongoing research in finance, economics, and machine learning."
+    items:
+      - title: "Transaction-Cost-Adjusted Return Prediction"
+        authors: "Aminimehr, A., Guo, H., Qin, Y."
+
   # Publications
   publications:
     enable: true
