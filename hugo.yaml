@@ -663,6 +663,11 @@ params:
             **Courses as Graduate Teaching Assistant:**
             <table style="border-collapse: collapse; width: 100%; margin-top: -10px;">
             <tr style="border: none;">
+              <td style="padding: 6px 8px; border: none; font-weight: 500; width: 20%; line-height: 1.6;">Spring 2027</td>
+              <td style="padding: 6px 8px; border: none; width: 50%; line-height: 1.6;">Business Analytics II</td>
+              <td style="padding: 6px 8px; border: none; text-align: left; line-height: 1.6;">By Dr. Iman Attari</td>
+            </tr>
+            <tr style="border: none;">
               <td style="padding: 6px 8px; border: none; font-weight: 500; width: 20%; line-height: 1.6;">Spring 2026</td>
               <td style="padding: 6px 8px; border: none; width: 50%; line-height: 1.6;">Business Analytics II</td>
               <td style="padding: 6px 8px; border: none; text-align: left; line-height: 1.6;">By Dr. Iman Attari</td>
