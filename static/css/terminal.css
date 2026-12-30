@@ -304,12 +304,15 @@ header .navbar .nav-link::after {
 #content .academic-section .section-heading h3 {
     width: 100%;
     margin: 0;
-    color: #2e261d !important;
+    color: #111111 !important;
+    -webkit-text-fill-color: #111111 !important;
     font-family: var(--academic-sans) !important;
     font-size: clamp(1.75rem, 2.5vw, 2.1rem) !important;
     font-weight: 700 !important;
     line-height: 1.2 !important;
+    opacity: 1 !important;
     text-align: left !important;
+    text-shadow: none !important;
 }
 
 .section-heading h3::before {
