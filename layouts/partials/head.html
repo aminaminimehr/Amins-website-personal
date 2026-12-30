@@ -2,7 +2,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="ie=edge">
 <meta http-equiv="Accept-CH" content="DPR, Viewport-Width, Width">
-<link rel="icon" href="{{ (printf "%sfavicon.svg" (.Site.Params.staticPath | default "")) | relURL }}" type="image/svg+xml">
+<link rel="icon" href="{{ (.Site.Params.favicon | default "/favicon.svg") | relURL }}" type="image/png">
 
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
