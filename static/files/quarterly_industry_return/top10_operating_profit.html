@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 10 Industries by Operating Profitability, 2000 onward</title>
+<style>
+  :root {
+    --bg: #f4efe6; --surface: #fffaf1; --panel: #eadfcf;
+    --line: rgba(92,73,49,0.18); --line-strong: rgba(92,73,49,0.32);
+    --text: #2e261d; --muted: #62584b; --dim: #857969;
+    --accent: #2f6f4e; --action: #6b4d33;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: Inter, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: var(--sans); }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+  .eyebrow { color: var(--accent); font-size: 0.8rem; font-weight: 650;
+    text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.6rem; }
+  h1 { font-family: var(--serif); font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 700; line-height: 1.15; margin: 0 0 0.8rem; color: var(--text); }
+  .lede { color: var(--muted); font-size: 1rem; line-height: 1.75; margin: 0 0 1.8rem;
+    max-width: 800px; }
+  .chart-card { background: var(--surface); border: 1px solid var(--line);
+    border-radius: 6px; padding: 1.4rem 1.2rem; box-shadow: 0 8px 56px rgba(15,80,100,0.06); }
+  .chart-card svg { width: 100%; height: auto; display: block; }
+  h2 { font-family: var(--serif); font-size: 1.25rem; font-weight: 700;
+    margin: 2.2rem 0 0.8rem; color: var(--text); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  thead th { text-align: left; color: var(--dim); font-weight: 650;
+    font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em;
+    padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--line-strong); }
+  tbody td { padding: 0.6rem 0.5rem; border-bottom: 1px solid var(--line);
+    color: var(--muted); white-space: nowrap; }
+  td.rank { color: var(--accent); font-weight: 700; width: 34px; }
+  td.ind, td.num { color: var(--text); }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .scroll-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
+  .scroll-wrap table { min-width: 100%; }
+  .scroll-wrap thead th { position: sticky; top: 0; background: var(--surface); }
+  .note { margin-top: 1.6rem; padding-top: 1.1rem; border-top: 1px solid var(--line);
+    color: var(--dim); font-size: 0.84rem; line-height: 1.7; }
+  .note strong { color: var(--muted); }
+  @media (max-width: 560px) {
+    .wrap { padding: 1.6rem 0.9rem 2rem; }
+    table { font-size: 0.82rem; }
+    thead th, tbody td { padding: 0.45rem 0.3rem; }
+  }
+</style>
+</head>
+<body>
+<section class="wrap">
+  <div class="eyebrow">Compustat &middot; Fama-French 48 Industries &middot; 2000&ndash;2026</div>
+  <h1>Top 10 Industries by Operating Profitability</h1>
+  <p class="lede">
+    Year-by-year median operating profitability for the ten industries that rank
+    highest by their average yearly median, measured the way the asset-pricing
+    literature does: Fama-French (2015) operating profitability,
+    <em>(Revenue &minus; COGS &minus; SG&amp;A &minus; Interest Expense) / Common Equity</em>.
+    Each point is the median across firms in that industry for that fiscal year;
+    the line shows how the industry&rsquo;s profitability evolved from 2000
+    through 2026. Financial firms are excluded because their operating
+    profit is not comparable. Source: Compustat annual fundamentals.
+  </p>
+
+  <div class="chart-card">
+    <svg viewBox="0 0 860 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top 10 industries: median operating profitability by year, 2000 onward">
+<rect x="0" y="0" width="860" height="460" fill="#fffaf1"/>
+<rect x="56" y="28" width="780" height="386" fill="#fffaf1" stroke="rgba(92,73,49,0.18)" stroke-width="1"/>
+<line x1="56" y1="414.0" x2="836" y2="414.0" stroke="rgba(92,73,49,0.12)" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="48" y="418.0" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="end">-5.44%</text>
+<line x1="56" y1="336.8" x2="836" y2="336.8" stroke="rgba(92,73,49,0.12)" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="48" y="340.8" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="end">10.34%</text>
+<line x1="56" y1="259.6" x2="836" y2="259.6" stroke="rgba(92,73,49,0.12)" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="48" y="263.6" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="end">26.13%</text>
+<line x1="56" y1="182.4" x2="836" y2="182.4" stroke="rgba(92,73,49,0.12)" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="48" y="186.4" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="end">41.91%</text>
+<line x1="56" y1="105.2" x2="836" y2="105.2" stroke="rgba(92,73,49,0.12)" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="48" y="109.2" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="end">57.69%</text>
+<line x1="56" y1="28.0" x2="836" y2="28.0" stroke="rgba(92,73,49,0.12)" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="48" y="32.0" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="end">73.48%</text>
+<line x1="56.0" y1="414" x2="56.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<text x="56.0" y="432" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="middle">2000</text>
+<line x1="86.0" y1="414" x2="86.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="116.0" y1="414" x2="116.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="146.0" y1="414" x2="146.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="176.0" y1="414" x2="176.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="206.0" y1="414" x2="206.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<text x="206.0" y="432" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="middle">2005</text>
+<line x1="236.0" y1="414" x2="236.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="266.0" y1="414" x2="266.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="296.0" y1="414" x2="296.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="326.0" y1="414" x2="326.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="356.0" y1="414" x2="356.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<text x="356.0" y="432" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="middle">2010</text>
+<line x1="386.0" y1="414" x2="386.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="416.0" y1="414" x2="416.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="446.0" y1="414" x2="446.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="476.0" y1="414" x2="476.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="506.0" y1="414" x2="506.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<text x="506.0" y="432" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="middle">2015</text>
+<line x1="536.0" y1="414" x2="536.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="566.0" y1="414" x2="566.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="596.0" y1="414" x2="596.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="626.0" y1="414" x2="626.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="656.0" y1="414" x2="656.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<text x="656.0" y="432" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="middle">2020</text>
+<line x1="686.0" y1="414" x2="686.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="716.0" y1="414" x2="716.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="746.0" y1="414" x2="746.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="776.0" y1="414" x2="776.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<line x1="806.0" y1="414" x2="806.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<text x="806.0" y="432" font-family="Inter, Arial, sans-serif" font-size="11" fill="#857969" text-anchor="middle">2025</text>
+<line x1="836.0" y1="414" x2="836.0" y2="418" stroke="rgba(92,73,49,0.32)" stroke-width="1"/>
+<text x="446.0" y="452" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="650" fill="#62584b" text-anchor="middle">Fiscal year</text>
+<text x="16" y="221.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="650" fill="#62584b" text-anchor="middle" transform="rotate(-90 16 221.0)">Median operating profitability</text>
+<polyline points="56.0,246.0 86.0,229.4 116.0,216.5 146.0,241.5 176.0,225.9 206.0,231.4 236.0,209.7 266.0,173.5 296.0,185.8 326.0,164.4 356.0,172.3 386.0,111.3 416.0,121.5 446.0,124.0 476.0,54.6 506.0,76.3 536.0,100.6 566.0,130.6 596.0,133.9 626.0,151.1 656.0,166.4 686.0,171.4 716.0,149.9 746.0,187.2 776.0,208.3" fill="none" stroke="#2f6f4e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="776.0" cy="208.3" r="3" fill="#2f6f4e"/>
+<polyline points="56.0,284.4 86.0,252.1 116.0,259.1 146.0,260.1 176.0,258.6 206.0,238.8 236.0,257.1 266.0,273.7 296.0,241.5 326.0,215.1 356.0,246.2 386.0,259.5 416.0,260.7 446.0,276.8 476.0,268.3 506.0,283.8 536.0,285.0 566.0,275.7 596.0,259.4 626.0,288.0 656.0,268.3 686.0,268.7 716.0,250.2 746.0,223.7 776.0,211.6 806.0,206.9" fill="none" stroke="#6b4d33" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="806.0" cy="206.9" r="3" fill="#6b4d33"/>
+<polyline points="116.0,267.4 146.0,306.8 176.0,264.5 206.0,261.9 236.0,221.0 266.0,218.6 296.0,129.6 326.0,192.6 356.0,225.6 386.0,274.5 416.0,285.8 446.0,360.6 476.0,360.7 506.0,346.3 536.0,359.5 566.0,201.6 596.0,254.2 626.0,252.2 656.0,377.0 686.0,208.4 716.0,93.4 746.0,193.1" fill="none" stroke="#3a6b8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="746.0" cy="193.1" r="3" fill="#3a6b8a"/>
+<polyline points="56.0,283.1 86.0,283.6 116.0,251.5 146.0,263.9 176.0,255.3 206.0,278.0 236.0,271.6 266.0,285.0 296.0,233.8 326.0,235.7 356.0,249.0 386.0,233.2 416.0,261.0 446.0,292.6 476.0,290.4 506.0,267.8 536.0,260.6 566.0,268.3 596.0,275.1 626.0,285.0 656.0,280.3 686.0,228.0 716.0,221.2 746.0,185.2" fill="none" stroke="#9a4a3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="746.0" cy="185.2" r="3" fill="#9a4a3a"/>
+<polyline points="56.0,252.3 86.0,274.9 116.0,248.6 146.0,270.6 176.0,288.9 206.0,283.4 236.0,278.7 266.0,268.0 296.0,243.0 326.0,282.1 356.0,274.1 386.0,256.4 416.0,258.1 446.0,255.9 476.0,220.5 506.0,214.8 536.0,212.5 566.0,239.8 596.0,233.3 626.0,259.4 656.0,283.3 686.0,271.0 716.0,267.7 746.0,267.7 776.0,269.0 806.0,296.9" fill="none" stroke="#8a6d3b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="806.0" cy="296.9" r="3" fill="#8a6d3b"/>
+<polyline points="56.0,286.3 86.0,271.9 116.0,265.1 146.0,269.6 176.0,269.3 206.0,276.1 236.0,274.3 266.0,279.8 296.0,268.8 326.0,252.1 356.0,241.1 386.0,247.1 416.0,215.8 446.0,245.7 476.0,239.1 506.0,220.2 536.0,251.6 566.0,271.6 596.0,245.7 626.0,270.2 656.0,349.7 686.0,291.1 716.0,296.1 746.0,270.5 776.0,251.1 806.0,253.3" fill="none" stroke="#5d4a8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="806.0" cy="253.3" r="3" fill="#5d4a8a"/>
+<polyline points="56.0,250.6 86.0,254.9 116.0,259.2 146.0,266.6 176.0,259.3 206.0,258.2 236.0,255.6 266.0,262.0 296.0,245.0 326.0,265.1 356.0,253.4 386.0,273.7 416.0,257.2 446.0,260.7 476.0,257.9 506.0,264.0 536.0,286.2 566.0,278.2 596.0,290.6 626.0,289.6 656.0,238.7 686.0,245.8 716.0,228.9 746.0,249.2 776.0,301.2 806.0,350.3" fill="none" stroke="#4a8a6d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="806.0" cy="350.3" r="3" fill="#4a8a6d"/>
+<polyline points="56.0,238.9 86.0,279.0 116.0,258.4 146.0,269.6 176.0,264.8 206.0,257.0 236.0,264.9 266.0,258.2 296.0,269.8 326.0,315.2 356.0,259.4 386.0,258.2 416.0,260.0 446.0,257.4 476.0,241.3 506.0,233.6 536.0,231.4 566.0,237.0 596.0,242.5 626.0,246.2 656.0,309.1 686.0,301.5 716.0,310.7 746.0,282.0 776.0,279.2 806.0,312.7" fill="none" stroke="#b5651d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="806.0" cy="312.7" r="3" fill="#b5651d"/>
+<polyline points="56.0,262.9 86.0,288.0 116.0,275.3 146.0,276.1 176.0,265.9 206.0,264.3 236.0,260.2 266.0,262.5 296.0,251.1 326.0,292.4 356.0,263.8 386.0,249.2 416.0,235.8 446.0,246.4 476.0,237.9 506.0,247.9 536.0,248.0 566.0,270.5 596.0,257.0 626.0,284.8 656.0,309.8 686.0,275.1 716.0,270.3 746.0,301.5 776.0,301.2 806.0,304.5" fill="none" stroke="#4a4a4a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="806.0" cy="304.5" r="3" fill="#4a4a4a"/>
+<polyline points="56.0,274.6 86.0,278.9 116.0,269.5 146.0,266.1 176.0,265.0 206.0,264.0 236.0,267.6 266.0,276.8 296.0,270.9 326.0,275.0 356.0,259.9 386.0,258.1 416.0,253.6 446.0,261.3 476.0,253.3 506.0,251.9 536.0,258.6 566.0,266.7 596.0,268.0 626.0,281.7 656.0,279.3 686.0,242.1 716.0,284.1 746.0,303.6 776.0,298.4 806.0,297.2 836.0,292.4" fill="none" stroke="#8a3a6b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="836.0" cy="292.4" r="3" fill="#8a3a6b"/>
+<rect x="60" y="28" width="220" height="178" fill="rgba(255,250,241,0.85)" stroke="rgba(92,73,49,0.18)" stroke-width="1" rx="4"/>
+<line x1="66" y1="40" x2="88" y2="40" stroke="#2f6f4e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="77" cy="40" r="2.6" fill="#2f6f4e"/>
+<text x="96" y="44" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#2e261d">1. Shipping Containers</text>
+<line x1="66" y1="57" x2="88" y2="57" stroke="#6b4d33" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="77" cy="57" r="2.6" fill="#6b4d33"/>
+<text x="96" y="61" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#2e261d">2. Candy & Soda</text>
+<line x1="66" y1="74" x2="88" y2="74" stroke="#3a6b8a" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="77" cy="74" r="2.6" fill="#3a6b8a"/>
+<text x="96" y="78" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#2e261d">3. Coal</text>
+<line x1="66" y1="91" x2="88" y2="91" stroke="#9a4a3a" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="77" cy="91" r="2.6" fill="#9a4a3a"/>
+<text x="96" y="95" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#2e261d">4. Printing & Publishing</text>
+<line x1="66" y1="108" x2="88" y2="108" stroke="#8a6d3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="77" cy="108" r="2.6" fill="#8a6d3b"/>
+<text x="96" y="112" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#2e261d">5. Business Supplies</text>
+<line x1="66" y1="125" x2="88" y2="125" stroke="#5d4a8a" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="77" cy="125" r="2.6" fill="#5d4a8a"/>
+<text x="96" y="129" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#2e261d">6. Restaurants & Hotels</text>
+<line x1="66" y1="142" x2="88" y2="142" stroke="#4a8a6d" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="77" cy="142" r="2.6" fill="#4a8a6d"/>
+<text x="96" y="146" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#2e261d">7. Rubber & Plastics</text>
+<line x1="66" y1="159" x2="88" y2="159" stroke="#b5651d" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="77" cy="159" r="2.6" fill="#b5651d"/>
+<text x="96" y="163" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#2e261d">8. Automobiles & Trucks</text>
+<line x1="66" y1="176" x2="88" y2="176" stroke="#4a4a4a" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="77" cy="176" r="2.6" fill="#4a4a4a"/>
+<text x="96" y="180" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#2e261d">9. Chemicals</text>
+<line x1="66" y1="193" x2="88" y2="193" stroke="#8a3a6b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="77" cy="193" r="2.6" fill="#8a3a6b"/>
+<text x="96" y="197" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#2e261d">10. Retail</text>
+</svg>
+  </div>
+
+  <h2>Summary</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>#</th><th>Industry</th><th>FF48</th>
+        <th style="text-align:right">Mean OP</th>
+        <th style="text-align:right">Median OP</th>
+        <th style="text-align:right">Years</th>
+        <th style="text-align:right">Firms (2026)</th>
+        <th style="text-align:right">Assets ($B)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="rank">1</td><td class="ind">Shipping Containers</td><td class="num">39</td><td class="num">44.99%</td><td class="num">44.17%</td><td class="num">25</td><td class="num">2</td><td class="num">5.7</td></tr>
+<tr><td class="rank">2</td><td class="ind">Candy & Soda</td><td class="num">3</td><td class="num">26.73%</td><td class="num">26.15%</td><td class="num">26</td><td class="num">0</td><td class="num">0.0</td></tr>
+<tr><td class="rank">3</td><td class="ind">Coal</td><td class="num">29</td><td class="num">26.64%</td><td class="num">26.44%</td><td class="num">22</td><td class="num">0</td><td class="num">0.0</td></tr>
+<tr><td class="rank">4</td><td class="ind">Printing & Publishing</td><td class="num">8</td><td class="num">26.05%</td><td class="num">24.85%</td><td class="num">24</td><td class="num">1</td><td class="num">15.5</td></tr>
+<tr><td class="rank">5</td><td class="ind">Business Supplies</td><td class="num">38</td><td class="num">25.96%</td><td class="num">24.47%</td><td class="num">26</td><td class="num">3</td><td class="num">49.5</td></tr>
+<tr><td class="rank">6</td><td class="ind">Restaurants & Hotels</td><td class="num">43</td><td class="num">25.15%</td><td class="num">24.19%</td><td class="num">26</td><td class="num">9</td><td class="num">20.2</td></tr>
+<tr><td class="rank">7</td><td class="ind">Rubber & Plastics</td><td class="num">15</td><td class="num">24.93%</td><td class="num">26.19%</td><td class="num">26</td><td class="num">0</td><td class="num">0.0</td></tr>
+<tr><td class="rank">8</td><td class="ind">Automobiles & Trucks</td><td class="num">23</td><td class="num">24.64%</td><td class="num">26.10%</td><td class="num">26</td><td class="num">5</td><td class="num">14.6</td></tr>
+<tr><td class="rank">9</td><td class="ind">Chemicals</td><td class="num">14</td><td class="num">24.13%</td><td class="num">25.01%</td><td class="num">26</td><td class="num">7</td><td class="num">73.0</td></tr>
+<tr><td class="rank">10</td><td class="ind">Retail</td><td class="num">42</td><td class="num">23.78%</td><td class="num">24.41%</td><td class="num">27</td><td class="num">18</td><td class="num">114.5</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Year-by-year median operating profitability</h2>
+  <div class="scroll-wrap">
+    <table>
+      <thead>
+        <tr><th>Industry</th><th>2000</th><th>2001</th><th>2002</th><th>2003</th><th>2004</th><th>2005</th><th>2006</th><th>2007</th><th>2008</th><th>2009</th><th>2010</th><th>2011</th><th>2012</th><th>2013</th><th>2014</th><th>2015</th><th>2016</th><th>2017</th><th>2018</th><th>2019</th><th>2020</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th>2026</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="ind">Shipping Containers</td><td class="num">28.91%</td><td class="num">32.30%</td><td class="num">34.93%</td><td class="num">29.83%</td><td class="num">33.02%</td><td class="num">31.90%</td><td class="num">36.34%</td><td class="num">43.72%</td><td class="num">41.21%</td><td class="num">45.59%</td><td class="num">43.97%</td><td class="num">56.45%</td><td class="num">54.37%</td><td class="num">53.84%</td><td class="num">68.04%</td><td class="num">63.61%</td><td class="num">58.64%</td><td class="num">52.49%</td><td class="num">51.84%</td><td class="num">48.30%</td><td class="num">45.18%</td><td class="num">44.17%</td><td class="num">48.55%</td><td class="num">40.93%</td><td class="num">36.61%</td><td class="num"></td><td class="num"></td></tr>
+<tr><td class="ind">Candy & Soda</td><td class="num">21.05%</td><td class="num">27.66%</td><td class="num">26.23%</td><td class="num">26.02%</td><td class="num">26.33%</td><td class="num">30.38%</td><td class="num">26.65%</td><td class="num">23.25%</td><td class="num">29.82%</td><td class="num">35.22%</td><td class="num">28.86%</td><td class="num">26.14%</td><td class="num">25.91%</td><td class="num">22.61%</td><td class="num">24.35%</td><td class="num">21.17%</td><td class="num">20.93%</td><td class="num">22.84%</td><td class="num">26.16%</td><td class="num">20.32%</td><td class="num">24.35%</td><td class="num">24.27%</td><td class="num">28.05%</td><td class="num">33.48%</td><td class="num">35.94%</td><td class="num">36.90%</td><td class="num"></td></tr>
+<tr><td class="ind">Coal</td><td class="num"></td><td class="num"></td><td class="num">24.54%</td><td class="num">16.47%</td><td class="num">25.13%</td><td class="num">25.65%</td><td class="num">34.01%</td><td class="num">34.50%</td><td class="num">52.71%</td><td class="num">39.83%</td><td class="num">33.09%</td><td class="num">23.08%</td><td class="num">20.77%</td><td class="num">5.47%</td><td class="num">5.45%</td><td class="num">8.39%</td><td class="num">5.69%</td><td class="num">37.98%</td><td class="num">27.24%</td><td class="num">27.63%</td><td class="num">2.12%</td><td class="num">36.60%</td><td class="num">60.11%</td><td class="num">39.73%</td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
+<tr><td class="ind">Printing & Publishing</td><td class="num">21.33%</td><td class="num">21.21%</td><td class="num">27.79%</td><td class="num">25.25%</td><td class="num">27.00%</td><td class="num">22.35%</td><td class="num">23.68%</td><td class="num">20.93%</td><td class="num">31.41%</td><td class="num">31.01%</td><td class="num">28.28%</td><td class="num">31.53%</td><td class="num">25.85%</td><td class="num">19.38%</td><td class="num">19.82%</td><td class="num">24.45%</td><td class="num">25.91%</td><td class="num">24.34%</td><td class="num">22.97%</td><td class="num">20.93%</td><td class="num">21.90%</td><td class="num">32.59%</td><td class="num">33.99%</td><td class="num">41.33%</td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
+<tr><td class="ind">Business Supplies</td><td class="num">27.62%</td><td class="num">23.01%</td><td class="num">28.37%</td><td class="num">23.87%</td><td class="num">20.13%</td><td class="num">21.27%</td><td class="num">22.22%</td><td class="num">24.41%</td><td class="num">29.52%</td><td class="num">21.52%</td><td class="num">23.17%</td><td class="num">26.79%</td><td class="num">26.43%</td><td class="num">26.88%</td><td class="num">34.12%</td><td class="num">35.29%</td><td class="num">35.76%</td><td class="num">30.17%</td><td class="num">31.50%</td><td class="num">26.16%</td><td class="num">21.28%</td><td class="num">23.79%</td><td class="num">24.48%</td><td class="num">24.46%</td><td class="num">24.20%</td><td class="num">18.50%</td><td class="num"></td></tr>
+<tr><td class="ind">Restaurants & Hotels</td><td class="num">20.67%</td><td class="num">23.60%</td><td class="num">25.01%</td><td class="num">24.08%</td><td class="num">24.14%</td><td class="num">22.74%</td><td class="num">23.13%</td><td class="num">21.99%</td><td class="num">24.24%</td><td class="num">27.66%</td><td class="num">29.91%</td><td class="num">28.68%</td><td class="num">35.08%</td><td class="num">28.97%</td><td class="num">30.32%</td><td class="num">34.19%</td><td class="num">27.76%</td><td class="num">23.68%</td><td class="num">28.98%</td><td class="num">23.96%</td><td class="num">7.69%</td><td class="num">19.69%</td><td class="num">18.65%</td><td class="num">23.91%</td><td class="num">27.86%</td><td class="num">27.42%</td><td class="num"></td></tr>
+<tr><td class="ind">Rubber & Plastics</td><td class="num">27.98%</td><td class="num">27.09%</td><td class="num">26.20%</td><td class="num">24.69%</td><td class="num">26.19%</td><td class="num">26.41%</td><td class="num">26.94%</td><td class="num">25.63%</td><td class="num">29.12%</td><td class="num">25.00%</td><td class="num">27.40%</td><td class="num">23.25%</td><td class="num">26.61%</td><td class="num">25.91%</td><td class="num">26.48%</td><td class="num">25.23%</td><td class="num">20.69%</td><td class="num">22.31%</td><td class="num">19.79%</td><td class="num">20.00%</td><td class="num">30.40%</td><td class="num">28.95%</td><td class="num">32.40%</td><td class="num">28.26%</td><td class="num">17.62%</td><td class="num">7.59%</td><td class="num"></td></tr>
+<tr><td class="ind">Automobiles & Trucks</td><td class="num">30.35%</td><td class="num">22.16%</td><td class="num">26.37%</td><td class="num">24.08%</td><td class="num">25.07%</td><td class="num">26.66%</td><td class="num">25.04%</td><td class="num">26.40%</td><td class="num">24.03%</td><td class="num">14.76%</td><td class="num">26.17%</td><td class="num">26.42%</td><td class="num">26.04%</td><td class="num">26.58%</td><td class="num">29.86%</td><td class="num">31.45%</td><td class="num">31.90%</td><td class="num">30.75%</td><td class="num">29.61%</td><td class="num">28.87%</td><td class="num">16.01%</td><td class="num">17.56%</td><td class="num">15.69%</td><td class="num">21.54%</td><td class="num">22.12%</td><td class="num">15.28%</td><td class="num"></td></tr>
+<tr><td class="ind">Chemicals</td><td class="num">25.44%</td><td class="num">20.31%</td><td class="num">22.92%</td><td class="num">22.74%</td><td class="num">24.84%</td><td class="num">25.17%</td><td class="num">25.99%</td><td class="num">25.53%</td><td class="num">27.87%</td><td class="num">19.42%</td><td class="num">25.26%</td><td class="num">28.25%</td><td class="num">30.99%</td><td class="num">28.82%</td><td class="num">30.57%</td><td class="num">28.51%</td><td class="num">28.50%</td><td class="num">23.89%</td><td class="num">26.66%</td><td class="num">20.97%</td><td class="num">15.86%</td><td class="num">22.95%</td><td class="num">23.93%</td><td class="num">17.55%</td><td class="num">17.61%</td><td class="num">16.95%</td><td class="num"></td></tr>
+<tr><td class="ind">Retail</td><td class="num">23.05%</td><td class="num">22.18%</td><td class="num">24.10%</td><td class="num">24.80%</td><td class="num">25.01%</td><td class="num">25.22%</td><td class="num">24.48%</td><td class="num">22.60%</td><td class="num">23.82%</td><td class="num">22.98%</td><td class="num">26.07%</td><td class="num">26.44%</td><td class="num">27.35%</td><td class="num">25.77%</td><td class="num">27.41%</td><td class="num">27.70%</td><td class="num">26.33%</td><td class="num">24.68%</td><td class="num">24.41%</td><td class="num">21.61%</td><td class="num">22.10%</td><td class="num">29.69%</td><td class="num">21.12%</td><td class="num">17.14%</td><td class="num">18.19%</td><td class="num">18.43%</td><td class="num">19.43%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <strong>Methodology.</strong>
+    Operating profitability OP = (REVT &minus; COGS &minus; XSGA &minus; XINT) / CEQ,
+    following Fama &amp; French (2015), &ldquo;A five-factor asset-pricing model,&rdquo;
+    <em>Journal of Financial Economics</em>. Missing interest expense is set to zero;
+    firms with non-positive book equity or missing REVT/COGS/XSGA are dropped;
+    firm-level OP is winsorized at the 1st/99th percentiles. For each fiscal year
+    from 2000 onward, the industry value is the median OP across firms in
+    that industry-year; industry-years with fewer than 10
+    firms are omitted. Industries are ranked by the mean of their yearly median OP
+    over the full sample, requiring at least 5 valid years.
+    Industry assignment uses the canonical Kenneth French 48-industry SIC mapping
+    based on Compustat historical SIC (<code>sich</code>). Financial firms (FF48
+    44&ndash;47: Banking, Insurance, Real Estate, Trading) are excluded.
+    Quarterly Compustat fundamentals (comp.fundq) from 2000 onward are
+    also downloaded and cached for downstream quarterly industry-return work.
+  </div>
+</section>
+</body>
+</html>
