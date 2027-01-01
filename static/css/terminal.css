@@ -84,9 +84,27 @@ header .navbar {
 
 .navbar-brand {
     display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--academic-text) !important;
+    line-height: 1.1;
+}
+
+.navbar-brand-logo {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.navbar-brand-copy {
+    display: flex;
     flex-direction: column;
     gap: 0.16rem;
-    color: var(--academic-text) !important;
+    min-width: 0;
+    color: var(--academic-text);
+    font-size: inherit;
     line-height: 1.1;
 }
 
@@ -95,7 +113,7 @@ header .navbar {
     font-weight: 650;
 }
 
-.navbar-brand span {
+.navbar-brand-copy > span {
     color: var(--academic-dim);
     font-size: 0.76rem;
 }
@@ -602,7 +620,17 @@ footer .card,
         font-size: 0.94rem;
     }
 
-    .navbar-brand span {
+    .navbar-brand-logo {
+        flex-basis: 24px;
+        width: 24px;
+        height: 24px;
+    }
+
+    .navbar-brand {
+        gap: 0.45rem;
+    }
+
+    .navbar-brand-copy > span {
         font-size: 0.7rem;
     }
 

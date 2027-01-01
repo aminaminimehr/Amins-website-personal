@@ -27,10 +27,12 @@
             <a class="navbar-brand primary-font text-wrap" href="{{ .Site.Home.RelPermalink }}">
                 {{ if and (or (.Site.Params.favicon) (.Site.Params.navbar.brandLogo)) (.Site.Params.navbar.showBrandLogo | default true) }}
                 <img src="{{ .Site.Params.navbar.brandLogo | default .Site.Params.favicon | relURL }}" width="30" height="30"
-                    class="d-inline-block align-top" alt="{{ .Site.Params.navbar.brandName | default .Site.Params.title }}">
+                    class="navbar-brand-logo" alt="">
                 {{ end }}
-                <strong>{{ .Site.Params.navbar.brandName | default .Site.Params.title }}</strong>
-                <span>Finance / Business Analytics</span>
+                <span class="navbar-brand-copy">
+                    <strong>{{ .Site.Params.navbar.brandName | default .Site.Params.title }}</strong>
+                    <span>Finance / Business Analytics</span>
+                </span>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
